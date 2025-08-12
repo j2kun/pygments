@@ -1,0 +1,33 @@
+---input---
+%result = arith.addi %lhs, %rhs : i32
+func.return %result : i32
+
+---tokens---
+'%'           Punctuation
+'result'      Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'arith.addi'  Keyword
+' '           Text
+'%'           Punctuation
+'lhs'         Keyword
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'rhs'         Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'i32'         Keyword
+'\n'          Text
+
+'func.return' Keyword
+' '           Text
+'%'           Punctuation
+'result'      Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'i32'         Keyword
+'\n'          Text

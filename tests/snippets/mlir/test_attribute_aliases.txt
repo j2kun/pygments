@@ -1,0 +1,57 @@
+---input---
+#map = affine_map<(d0, d1) -> (d0, d1)>
+#attr = dense<[1, 2, 3]> : tensor<3xi32>
+
+---tokens---
+'#'           Punctuation
+'map'         Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'affine_map'  Keyword
+'<'           Punctuation
+'('           Punctuation
+'d0'          Keyword
+','           Punctuation
+' '           Text
+'d1'          Keyword
+')'           Punctuation
+' '           Text
+'-'           Punctuation
+'>'           Punctuation
+' '           Text
+'('           Punctuation
+'d0'          Keyword
+','           Punctuation
+' '           Text
+'d1'          Keyword
+')'           Punctuation
+'>'           Punctuation
+'\n'          Text
+
+'#'           Punctuation
+'attr'        Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'dense'       Keyword
+'<'           Punctuation
+'['           Punctuation
+'1'           Literal.Number
+','           Punctuation
+' '           Text
+'2'           Literal.Number
+','           Punctuation
+' '           Text
+'3'           Literal.Number
+']'           Punctuation
+'>'           Punctuation
+' '           Text
+':'           Punctuation
+' '           Text
+'tensor'      Keyword
+'<'           Punctuation
+'3'           Literal.Number
+'xi32'        Keyword
+'>'           Punctuation
+'\n'          Text

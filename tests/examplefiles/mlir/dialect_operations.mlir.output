@@ -1,0 +1,470 @@
+'// Examples of different MLIR dialects' Comment
+'\n'          Text
+
+'module'      Keyword
+' '           Text
+'{'           Punctuation
+'\n'          Text
+
+'  '          Text
+'// Arithmetic dialect' Comment
+'\n'          Text
+
+'  '          Text
+'func.func'   Keyword
+' '           Text
+'@'           Punctuation
+'arithmetic_ops' Keyword
+'('           Punctuation
+'%'           Punctuation
+'arg0'        Keyword
+':'           Punctuation
+' '           Text
+'f32'         Keyword
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'arg1'        Keyword
+':'           Punctuation
+' '           Text
+'f32'         Keyword
+')'           Punctuation
+' '           Text
+'-'           Punctuation
+'>'           Punctuation
+' '           Text
+'f32'         Keyword
+' '           Text
+'{'           Punctuation
+'\n'          Text
+
+'    '        Text
+'%'           Punctuation
+'0'           Literal.Number
+' '           Text
+'='           Punctuation
+' '           Text
+'arith.addf'  Keyword
+' '           Text
+'%'           Punctuation
+'arg0'        Keyword
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'arg1'        Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'f32'         Keyword
+'\n'          Text
+
+'    '        Text
+'%'           Punctuation
+'1'           Literal.Number
+' '           Text
+'='           Punctuation
+' '           Text
+'arith.mulf'  Keyword
+' '           Text
+'%'           Punctuation
+'0'           Literal.Number
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'arg1'        Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'f32'         Keyword
+'\n'          Text
+
+'    '        Text
+'%'           Punctuation
+'2'           Literal.Number
+' '           Text
+'='           Punctuation
+' '           Text
+'arith.divf'  Keyword
+' '           Text
+'%'           Punctuation
+'1'           Literal.Number
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'arg0'        Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'f32'         Keyword
+'\n'          Text
+
+'    '        Text
+'func.return' Keyword
+' '           Text
+'%'           Punctuation
+'2'           Literal.Number
+' '           Text
+':'           Punctuation
+' '           Text
+'f32'         Keyword
+'\n'          Text
+
+'  '          Text
+'}'           Punctuation
+'\n'          Text
+
+'\n'          Text
+
+'  '          Text
+'// Memory dialect' Comment
+'\n'          Text
+
+'  '          Text
+'func.func'   Keyword
+' '           Text
+'@'           Punctuation
+'memory_ops'  Keyword
+'('           Punctuation
+')'           Punctuation
+' '           Text
+'{'           Punctuation
+'\n'          Text
+
+'    '        Text
+'%'           Punctuation
+'c1'          Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'arith.constant' Keyword
+' '           Text
+'1'           Literal.Number
+' '           Text
+':'           Punctuation
+' '           Text
+'index'       Keyword
+'\n'          Text
+
+'    '        Text
+'%'           Punctuation
+'c10'         Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'arith.constant' Keyword
+' '           Text
+'10'          Literal.Number
+' '           Text
+':'           Punctuation
+' '           Text
+'index'       Keyword
+'\n'          Text
+
+'    '        Text
+'%'           Punctuation
+'alloc'       Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'memref.alloc' Keyword
+'('           Punctuation
+'%'           Punctuation
+'c10'         Keyword
+')'           Punctuation
+' '           Text
+':'           Punctuation
+' '           Text
+'memref'      Keyword
+'<'           Punctuation
+'?'           Punctuation
+'xf32'        Keyword
+'>'           Punctuation
+'\n'          Text
+
+'    '        Text
+'%'           Punctuation
+'val'         Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'arith.constant' Keyword
+' '           Text
+'42.0'        Literal.Number
+' '           Text
+':'           Punctuation
+' '           Text
+'f32'         Keyword
+'\n'          Text
+
+'    '        Text
+'memref.store' Keyword
+' '           Text
+'%'           Punctuation
+'val'         Keyword
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'alloc'       Keyword
+'['           Punctuation
+'%'           Punctuation
+'c1'          Keyword
+']'           Punctuation
+' '           Text
+':'           Punctuation
+' '           Text
+'memref'      Keyword
+'<'           Punctuation
+'?'           Punctuation
+'xf32'        Keyword
+'>'           Punctuation
+'\n'          Text
+
+'    '        Text
+'%'           Punctuation
+'loaded'      Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'memref.load' Keyword
+' '           Text
+'%'           Punctuation
+'alloc'       Keyword
+'['           Punctuation
+'%'           Punctuation
+'c1'          Keyword
+']'           Punctuation
+' '           Text
+':'           Punctuation
+' '           Text
+'memref'      Keyword
+'<'           Punctuation
+'?'           Punctuation
+'xf32'        Keyword
+'>'           Punctuation
+'\n'          Text
+
+'    '        Text
+'memref.dealloc' Keyword
+' '           Text
+'%'           Punctuation
+'alloc'       Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'memref'      Keyword
+'<'           Punctuation
+'?'           Punctuation
+'xf32'        Keyword
+'>'           Punctuation
+'\n'          Text
+
+'    '        Text
+'func.return' Keyword
+'\n'          Text
+
+'  '          Text
+'}'           Punctuation
+'\n'          Text
+
+'\n'          Text
+
+'  '          Text
+'// Control flow dialect' Comment
+'\n'          Text
+
+'  '          Text
+'func.func'   Keyword
+' '           Text
+'@'           Punctuation
+'control_flow' Keyword
+'('           Punctuation
+'%'           Punctuation
+'arg0'        Keyword
+':'           Punctuation
+' '           Text
+'i1'          Keyword
+')'           Punctuation
+' '           Text
+'{'           Punctuation
+'\n'          Text
+
+'    '        Text
+'cf.cond_br'  Keyword
+' '           Text
+'%'           Punctuation
+'arg0'        Keyword
+','           Punctuation
+' '           Text
+'^bb1'        Keyword.Control
+','           Punctuation
+' '           Text
+'^bb2'        Keyword.Control
+'\n'          Text
+
+'  '          Text
+'^bb1'        Keyword.Control
+':'           Punctuation
+'\n'          Text
+
+'    '        Text
+'cf.br'       Keyword
+' '           Text
+'^bb3'        Keyword.Control
+'\n'          Text
+
+'  '          Text
+'^bb2'        Keyword.Control
+':'           Punctuation
+'\n'          Text
+
+'    '        Text
+'cf.br'       Keyword
+' '           Text
+'^bb3'        Keyword.Control
+'\n'          Text
+
+'  '          Text
+'^bb3'        Keyword.Control
+':'           Punctuation
+'\n'          Text
+
+'    '        Text
+'func.return' Keyword
+'\n'          Text
+
+'  '          Text
+'}'           Punctuation
+'\n'          Text
+
+'\n'          Text
+
+'  '          Text
+'// String literals and escape sequences' Comment
+'\n'          Text
+
+'  '          Text
+'func.func'   Keyword
+' '           Text
+'@'           Punctuation
+'string_examples' Keyword
+'('           Punctuation
+')'           Punctuation
+' '           Text
+'{'           Punctuation
+'\n'          Text
+
+'    '        Text
+'%'           Punctuation
+'str1'        Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'llvm.mlir.constant' Keyword
+'('           Punctuation
+'"'           Punctuation
+'H'           Literal.String
+'e'           Literal.String
+'l'           Literal.String
+'l'           Literal.String
+'o'           Literal.String
+' '           Literal.String
+'W'           Literal.String
+'o'           Literal.String
+'r'           Literal.String
+'l'           Literal.String
+'d'           Literal.String
+'"'           Punctuation
+')'           Punctuation
+' '           Text
+':'           Punctuation
+' '           Text
+'!'           Punctuation
+'llvm.ptr'    Keyword
+'<'           Punctuation
+'i8'          Keyword
+'>'           Punctuation
+'\n'          Text
+
+'    '        Text
+'%'           Punctuation
+'str2'        Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'llvm.mlir.constant' Keyword
+'('           Punctuation
+'"'           Punctuation
+'L'           Literal.String
+'i'           Literal.String
+'n'           Literal.String
+'e'           Literal.String
+'1'           Literal.String
+'\\n'         Literal.String.Escape
+'L'           Literal.String
+'i'           Literal.String
+'n'           Literal.String
+'e'           Literal.String
+'2'           Literal.String
+'\\t'         Literal.String.Escape
+'T'           Literal.String
+'a'           Literal.String
+'b'           Literal.String
+'b'           Literal.String
+'e'           Literal.String
+'d'           Literal.String
+'"'           Punctuation
+')'           Punctuation
+' '           Text
+':'           Punctuation
+' '           Text
+'!'           Punctuation
+'llvm.ptr'    Keyword
+'<'           Punctuation
+'i8'          Keyword
+'>'           Punctuation
+'\n'          Text
+
+'    '        Text
+'%'           Punctuation
+'str3'        Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'llvm.mlir.constant' Keyword
+'('           Punctuation
+'"'           Punctuation
+'Q'           Literal.String
+'u'           Literal.String
+'o'           Literal.String
+'t'           Literal.String
+'e'           Literal.String
+':'           Literal.String
+' '           Literal.String
+'\\"'         Literal.String.Escape
+'t'           Literal.String
+'e'           Literal.String
+'s'           Literal.String
+'t'           Literal.String
+'\\"'         Literal.String.Escape
+'"'           Punctuation
+')'           Punctuation
+' '           Text
+':'           Punctuation
+' '           Text
+'!'           Punctuation
+'llvm.ptr'    Keyword
+'<'           Punctuation
+'i8'          Keyword
+'>'           Punctuation
+'\n'          Text
+
+'    '        Text
+'func.return' Keyword
+'\n'          Text
+
+'  '          Text
+'}'           Punctuation
+'\n'          Text
+
+'}'           Punctuation
+'\n'          Text

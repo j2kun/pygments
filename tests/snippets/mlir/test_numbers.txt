@@ -1,0 +1,12 @@
+---input---
+42 3.14 0x1A2B 1.5e-10
+
+---tokens---
+'42'          Literal.Number
+' '           Text
+'3.14'        Literal.Number
+' '           Text
+'0x1A2B'      Literal.Number
+' '           Text
+'1.5e-10'     Literal.Number
+'\n'          Text

@@ -1,0 +1,22 @@
+---input---
+// This is a comment
+func.func @test() // inline comment
+  func.return
+
+---tokens---
+'// This is a comment' Comment
+'\n'          Text
+
+'func.func'   Keyword
+' '           Text
+'@'           Punctuation
+'test'        Keyword
+'('           Punctuation
+')'           Punctuation
+' '           Text
+'// inline comment' Comment
+'\n'          Text
+
+'  '          Text
+'func.return' Keyword
+'\n'          Text

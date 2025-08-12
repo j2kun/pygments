@@ -1,0 +1,452 @@
+'// Tensor operation examples with type aliases and attribute aliases' Comment
+'\n'          Text
+
+'!'           Punctuation
+'matrix'      Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'tensor'      Keyword
+'<'           Punctuation
+'2'           Literal.Number
+'x3xf32'      Keyword
+'>'           Punctuation
+'\n'          Text
+
+'!'           Punctuation
+'vector'      Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'tensor'      Keyword
+'<'           Punctuation
+'3'           Literal.Number
+'xf32'        Keyword
+'>'           Punctuation
+'\n'          Text
+
+'#'           Punctuation
+'map'         Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'affine_map'  Keyword
+'<'           Punctuation
+'('           Punctuation
+'d0'          Keyword
+','           Punctuation
+' '           Text
+'d1'          Keyword
+')'           Punctuation
+' '           Text
+'-'           Punctuation
+'>'           Punctuation
+' '           Text
+'('           Punctuation
+'d0'          Keyword
+','           Punctuation
+' '           Text
+'d1'          Keyword
+')'           Punctuation
+'>'           Punctuation
+'\n'          Text
+
+'#'           Punctuation
+'dense_attr'  Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'dense'       Keyword
+'<'           Punctuation
+'['           Punctuation
+'['           Punctuation
+'1.0'         Literal.Number
+','           Punctuation
+' '           Text
+'2.0'         Literal.Number
+','           Punctuation
+' '           Text
+'3.0'         Literal.Number
+']'           Punctuation
+','           Punctuation
+' '           Text
+'['           Punctuation
+'4.0'         Literal.Number
+','           Punctuation
+' '           Text
+'5.0'         Literal.Number
+','           Punctuation
+' '           Text
+'6.0'         Literal.Number
+']'           Punctuation
+']'           Punctuation
+'>'           Punctuation
+' '           Text
+':'           Punctuation
+' '           Text
+'tensor'      Keyword
+'<'           Punctuation
+'2'           Literal.Number
+'x3xf32'      Keyword
+'>'           Punctuation
+'\n'          Text
+
+'\n'          Text
+
+'func.func'   Keyword
+' '           Text
+'@'           Punctuation
+'matrix_mul'  Keyword
+'('           Punctuation
+'%'           Punctuation
+'lhs'         Keyword
+':'           Punctuation
+' '           Text
+'!'           Punctuation
+'matrix'      Keyword
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'rhs'         Keyword
+':'           Punctuation
+' '           Text
+'!'           Punctuation
+'vector'      Keyword
+')'           Punctuation
+' '           Text
+'-'           Punctuation
+'>'           Punctuation
+' '           Text
+'!'           Punctuation
+'vector'      Keyword
+' '           Text
+'{'           Punctuation
+'\n'          Text
+
+'  '          Text
+'%'           Punctuation
+'0'           Literal.Number
+' '           Text
+'='           Punctuation
+' '           Text
+'"'           Punctuation
+'t'           Literal.String
+'e'           Literal.String
+'n'           Literal.String
+'s'           Literal.String
+'o'           Literal.String
+'r'           Literal.String
+'.'           Literal.String
+'e'           Literal.String
+'m'           Literal.String
+'p'           Literal.String
+'t'           Literal.String
+'y'           Literal.String
+'"'           Punctuation
+'('           Punctuation
+')'           Punctuation
+' '           Text
+':'           Punctuation
+' '           Text
+'('           Punctuation
+')'           Punctuation
+' '           Text
+'-'           Punctuation
+'>'           Punctuation
+' '           Text
+'!'           Punctuation
+'vector'      Keyword
+'\n'          Text
+
+'  '          Text
+'%'           Punctuation
+'1'           Literal.Number
+' '           Text
+'='           Punctuation
+' '           Text
+'linalg.matvec' Keyword
+' '           Text
+'ins'         Keyword
+'('           Punctuation
+'%'           Punctuation
+'lhs'         Keyword
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'rhs'         Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'!'           Punctuation
+'matrix'      Keyword
+','           Punctuation
+' '           Text
+'!'           Punctuation
+'vector'      Keyword
+')'           Punctuation
+' '           Text
+'outs'        Keyword
+'('           Punctuation
+'%'           Punctuation
+'0'           Literal.Number
+' '           Text
+':'           Punctuation
+' '           Text
+'!'           Punctuation
+'vector'      Keyword
+')'           Punctuation
+' '           Text
+'-'           Punctuation
+'>'           Punctuation
+' '           Text
+'!'           Punctuation
+'vector'      Keyword
+'\n'          Text
+
+'  '          Text
+'func.return' Keyword
+' '           Text
+'%'           Punctuation
+'1'           Literal.Number
+' '           Text
+':'           Punctuation
+' '           Text
+'!'           Punctuation
+'vector'      Keyword
+'\n'          Text
+
+'}'           Punctuation
+'\n'          Text
+
+'\n'          Text
+
+'func.func'   Keyword
+' '           Text
+'@'           Punctuation
+'create_constant' Keyword
+'('           Punctuation
+')'           Punctuation
+' '           Text
+'-'           Punctuation
+'>'           Punctuation
+' '           Text
+'!'           Punctuation
+'matrix'      Keyword
+' '           Text
+'{'           Punctuation
+'\n'          Text
+
+'  '          Text
+'%'           Punctuation
+'cst'         Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'arith.constant' Keyword
+' '           Text
+'#'           Punctuation
+'dense_attr'  Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'!'           Punctuation
+'matrix'      Keyword
+'\n'          Text
+
+'  '          Text
+'func.return' Keyword
+' '           Text
+'%'           Punctuation
+'cst'         Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'!'           Punctuation
+'matrix'      Keyword
+'\n'          Text
+
+'}'           Punctuation
+'\n'          Text
+
+'\n'          Text
+
+'// Function with attributes and nested regions' Comment
+'\n'          Text
+
+'func.func'   Keyword
+' '           Text
+'@'           Punctuation
+'with_attributes' Keyword
+'('           Punctuation
+'%'           Punctuation
+'arg0'        Keyword
+':'           Punctuation
+' '           Text
+'memref'      Keyword
+'<'           Punctuation
+'?'           Punctuation
+'xf32'        Keyword
+'>'           Punctuation
+')'           Punctuation
+' '           Text
+'attributes'  Keyword
+' '           Text
+'{'           Punctuation
+'sym_visibility' Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'"'           Punctuation
+'p'           Literal.String
+'r'           Literal.String
+'i'           Literal.String
+'v'           Literal.String
+'a'           Literal.String
+'t'           Literal.String
+'e'           Literal.String
+'"'           Punctuation
+'}'           Punctuation
+' '           Text
+'{'           Punctuation
+'\n'          Text
+
+'  '          Text
+'%'           Punctuation
+'c0'          Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'arith.constant' Keyword
+' '           Text
+'0'           Literal.Number
+' '           Text
+':'           Punctuation
+' '           Text
+'index'       Keyword
+'\n'          Text
+
+'  '          Text
+'%'           Punctuation
+'dim'         Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'memref.dim'  Keyword
+' '           Text
+'%'           Punctuation
+'arg0'        Keyword
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'c0'          Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'memref'      Keyword
+'<'           Punctuation
+'?'           Punctuation
+'xf32'        Keyword
+'>'           Punctuation
+'\n'          Text
+
+'  '          Text
+'scf.for'     Keyword
+' '           Text
+'%'           Punctuation
+'i'           Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'%'           Punctuation
+'c0'          Keyword
+' '           Text
+'to'          Keyword
+' '           Text
+'%'           Punctuation
+'dim'         Keyword
+' '           Text
+'step'        Keyword
+' '           Text
+'%'           Punctuation
+'c0'          Keyword
+' '           Text
+'{'           Punctuation
+'\n'          Text
+
+'    '        Text
+'%'           Punctuation
+'val'         Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'memref.load' Keyword
+' '           Text
+'%'           Punctuation
+'arg0'        Keyword
+'['           Punctuation
+'%'           Punctuation
+'i'           Keyword
+']'           Punctuation
+' '           Text
+':'           Punctuation
+' '           Text
+'memref'      Keyword
+'<'           Punctuation
+'?'           Punctuation
+'xf32'        Keyword
+'>'           Punctuation
+'\n'          Text
+
+'    '        Text
+'%'           Punctuation
+'newval'      Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'arith.addf'  Keyword
+' '           Text
+'%'           Punctuation
+'val'         Keyword
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'val'         Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'f32'         Keyword
+'\n'          Text
+
+'    '        Text
+'memref.store' Keyword
+' '           Text
+'%'           Punctuation
+'newval'      Keyword
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'arg0'        Keyword
+'['           Punctuation
+'%'           Punctuation
+'i'           Keyword
+']'           Punctuation
+' '           Text
+':'           Punctuation
+' '           Text
+'memref'      Keyword
+'<'           Punctuation
+'?'           Punctuation
+'xf32'        Keyword
+'>'           Punctuation
+'\n'          Text
+
+'  '          Text
+'}'           Punctuation
+'\n'          Text
+
+'  '          Text
+'func.return' Keyword
+'\n'          Text
+
+'}'           Punctuation
+'\n'          Text

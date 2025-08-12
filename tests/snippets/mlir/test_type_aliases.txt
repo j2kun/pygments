@@ -1,0 +1,28 @@
+---input---
+!matrix = tensor<2x3xf32>
+!custom = !mytype.custom<attr>
+
+---tokens---
+'!'           Punctuation
+'matrix'      Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'tensor'      Keyword
+'<'           Punctuation
+'2'           Literal.Number
+'x3xf32'      Keyword
+'>'           Punctuation
+'\n'          Text
+
+'!'           Punctuation
+'custom'      Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'!'           Punctuation
+'mytype.custom' Keyword
+'<'           Punctuation
+'attr'        Keyword
+'>'           Punctuation
+'\n'          Text

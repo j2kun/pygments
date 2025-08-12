@@ -1,0 +1,31 @@
+---input---
+^bb0(%arg0: i32):
+  cf.br ^bb1
+^bb1:
+  func.return
+
+---tokens---
+'^bb0'        Keyword.Control
+'('           Punctuation
+'%'           Punctuation
+'arg0'        Keyword
+':'           Punctuation
+' '           Text
+'i32'         Keyword
+')'           Punctuation
+':'           Punctuation
+'\n'          Text
+
+'  '          Text
+'cf.br'       Keyword
+' '           Text
+'^bb1'        Keyword.Control
+'\n'          Text
+
+'^bb1'        Keyword.Control
+':'           Punctuation
+'\n'          Text
+
+'  '          Text
+'func.return' Keyword
+'\n'          Text

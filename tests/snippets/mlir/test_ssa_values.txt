@@ -1,0 +1,19 @@
+---input---
+%arg0 %result %0 %123 %tensor.cast
+
+---tokens---
+'%'           Punctuation
+'arg0'        Keyword
+' '           Text
+'%'           Punctuation
+'result'      Keyword
+' '           Text
+'%'           Punctuation
+'0'           Literal.Number
+' '           Text
+'%'           Punctuation
+'123'         Literal.Number
+' '           Text
+'%'           Punctuation
+'tensor.cast' Keyword
+'\n'          Text

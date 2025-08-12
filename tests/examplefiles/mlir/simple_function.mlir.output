@@ -1,0 +1,148 @@
+'// Simple MLIR function example' Comment
+'\n'          Text
+
+'func.func'   Keyword
+' '           Text
+'@'           Punctuation
+'add'         Keyword
+'('           Punctuation
+'%'           Punctuation
+'arg0'        Keyword
+':'           Punctuation
+' '           Text
+'i32'         Keyword
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'arg1'        Keyword
+':'           Punctuation
+' '           Text
+'i32'         Keyword
+')'           Punctuation
+' '           Text
+'-'           Punctuation
+'>'           Punctuation
+' '           Text
+'i32'         Keyword
+' '           Text
+'{'           Punctuation
+'\n'          Text
+
+'  '          Text
+'%'           Punctuation
+'result'      Keyword
+' '           Text
+'='           Punctuation
+' '           Text
+'arith.addi'  Keyword
+' '           Text
+'%'           Punctuation
+'arg0'        Keyword
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'arg1'        Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'i32'         Keyword
+'\n'          Text
+
+'  '          Text
+'func.return' Keyword
+' '           Text
+'%'           Punctuation
+'result'      Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'i32'         Keyword
+'\n'          Text
+
+'}'           Punctuation
+'\n'          Text
+
+'\n'          Text
+
+'// Function with control flow' Comment
+'\n'          Text
+
+'func.func'   Keyword
+' '           Text
+'@'           Punctuation
+'conditional' Keyword
+'('           Punctuation
+'%'           Punctuation
+'arg0'        Keyword
+':'           Punctuation
+' '           Text
+'i1'          Keyword
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'arg1'        Keyword
+':'           Punctuation
+' '           Text
+'i32'         Keyword
+','           Punctuation
+' '           Text
+'%'           Punctuation
+'arg2'        Keyword
+':'           Punctuation
+' '           Text
+'i32'         Keyword
+')'           Punctuation
+' '           Text
+'-'           Punctuation
+'>'           Punctuation
+' '           Text
+'i32'         Keyword
+' '           Text
+'{'           Punctuation
+'\n'          Text
+
+'  '          Text
+'cf.cond_br'  Keyword
+' '           Text
+'%'           Punctuation
+'arg0'        Keyword
+','           Punctuation
+' '           Text
+'^bb1'        Keyword.Control
+','           Punctuation
+' '           Text
+'^bb2'        Keyword.Control
+'\n'          Text
+
+'^bb1'        Keyword.Control
+':'           Punctuation
+'\n'          Text
+
+'  '          Text
+'func.return' Keyword
+' '           Text
+'%'           Punctuation
+'arg1'        Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'i32'         Keyword
+'\n'          Text
+
+'^bb2'        Keyword.Control
+':'           Punctuation
+'\n'          Text
+
+'  '          Text
+'func.return' Keyword
+' '           Text
+'%'           Punctuation
+'arg2'        Keyword
+' '           Text
+':'           Punctuation
+' '           Text
+'i32'         Keyword
+'\n'          Text
+
+'}'           Punctuation
+'\n'          Text
