@@ -1,0 +1,6 @@
+---input---
+%arg0
+
+---tokens---
+'%'           Punctuation
+'arg0'        Keyword

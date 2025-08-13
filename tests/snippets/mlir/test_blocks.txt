@@ -1,31 +1,48 @@
 ---input---
-^bb0(%arg0: i32):
-  cf.br ^bb1
-^bb1:
-  func.return
+module {
+  func.func {
+  ^bb0(%arg0: i32):
+    cf.br ^bb1
+  ^bb1:
+    func.return
+  }
+}
 
 ---tokens---
-'^bb0'        Keyword.Control
-'('           Punctuation
-'%'           Punctuation
-'arg0'        Keyword
-':'           Punctuation
+'module'      Name.Variable
 ' '           Text
-'i32'         Keyword
-')'           Punctuation
-':'           Punctuation
-'\n'          Text
+'{\n  '       Punctuation
+'func.func'   Keyword
+' '           Error
+'{\n  '       Punctuation
+'^bb0'        Keyword.Control
+'('           Error
+'%arg0'       Name.Variable
+':'           Error
+' '           Error
+'i32'         Name.Type
+')'           Error
+':'           Error
+'\n'          Text.Whitespace
 
-'  '          Text
+'    '        Text
 'cf.br'       Keyword
 ' '           Text
 '^bb1'        Keyword.Control
 '\n'          Text
 
+'  '          Text
 '^bb1'        Keyword.Control
-':'           Punctuation
+':'           Error
+'\n'          Text
+
+'    '        Text
+'func.return' Keyword
 '\n'          Text
 
 '  '          Text
-'func.return' Keyword
+'}'           Error
+'\n'          Text
+
+'}'           Error
 '\n'          Text

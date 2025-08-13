@@ -1,0 +1,13 @@
+---input---
+module {
+}
+
+---tokens---
+'mod'         Text
+'ule'         Text
+' '           Text
+'{'           Punctuation
+'\n'          Text
+
+'}'           Punctuation
+'\n'          Text
